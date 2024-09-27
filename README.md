@@ -1,5 +1,4 @@
 # T10D16
-The Russian version of the task can be found in the repository.
 
 You can find some useful video materials in the "Projects (Media)" section on the Platform.
 
