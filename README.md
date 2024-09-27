@@ -1,5 +1,6 @@
 # T10D16
 
+
 You can find some useful video materials in the "Projects (Media)" section on the Platform.
 
 ![This_day_will_help_you_get_acquainted_with_characters_and_strings_C](misc/eng/images/day10_door.png)
