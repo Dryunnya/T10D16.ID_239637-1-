@@ -3,7 +3,7 @@
 
 Полезные видеоматериалы ты можешь найти в разделе "Projects (Media)" на Платформе.
 
-![This day will help you get acquainted with characters and strings (C).](misc/rus/images/day10_door.png)
+![This_day_will_help_you_get_acquainted_with_characters_and_strings_C](misc/rus/images/day10_door.png)
 
 
 ## Contents
