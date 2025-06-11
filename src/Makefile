@@ -1,20 +1,23 @@
-CC=gcc
-CFLAGS=-Wall -Werror -Wextra
-SRC_DIR=src
-BUILD_DIR=build
-TARGET=Quest_1
-SOURCES=$(SRC_DIR)/s21_string.c $(SRC_DIR)/s21_string_test.c
-OBJECTS=$(SOURCES:.c=.o)
+CC = gcc
+CFLAGS = -std=c11 -Wall -Wextra
+SRC_DIR = src
+BUILD_DIR = ../build
+TARGET = $(BUILD_DIR)/Quest_1
 
-all: strlen_tests
+all: $(TARGET)
 
-strlen_tests: $(OBJECTS)
-    @mkdir -p $(BUILD_DIR)
-    $(CC) $(CFLAGS) -o $(BUILD_DIR)/$(TARGET) $(OBJECTS)
+$(TARGET): strlen_tests.o s21_string.o
+	@mkdir -p $(BUILD_DIR)
+	$(CC) $^ -o $@
 
-$(BUILD_DIR)/%.o: $(SRC_DIR)/%.c
-    @mkdir -p $(BUILD_DIR)
-    $(CC) -c $(CFLAGS) $< -o $@
+s21_string.o: s21_string.c s21_string.h
+	$(CC) $(CFLAGS) -c s21_string.c -o s21_string.o
+
+strlen_tests.o: s21_string_test.c s21_string.h
+	$(CC) $(CFLAGS) -c s21_string_test.c -o strlen_tests.o
 
 clean:
-    rm -rf $(BUILD_DIR)
+	rm -f *.o src
+	rm -f ../build/Quest_1
+	
+.PHONY: clean

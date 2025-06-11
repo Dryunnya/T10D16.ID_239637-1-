@@ -1,14 +1,11 @@
 #include "s21_string.h"
 
-int s21_strlen(char *str) {
-    if (str == NULL) {
-        return 0;
+size_t s21_strlen(const char *str) {
+    size_t length = 0;
+    if (str != NULL) {
+        while (str[length] != '\0') {
+            length++;
+        }
     }
-
-    char *start = str; 
-    while (*str != '\n') {
-        str++; 
-    }
-
-    return (int)(str - start);
+    return length;
 }
